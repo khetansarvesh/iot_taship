@@ -1,0 +1,42 @@
+# Python Requirements for IoT Lab - ENEB341
+# MQTT Communication and Data Visualization
+
+# MQTT client library for Python
+paho-mqtt==1.6.1
+
+# Data manipulation and analysis
+pandas==2.0.3
+numpy==1.24.3
+
+# Interactive plotting and visualization
+plotly==5.15.0
+
+# Web app framework for dashboards
+streamlit==1.25.0
+
+# JSON handling (usually built-in, but specified for compatibility)
+# json - built-in module
+
+# Date and time handling (built-in)
+# datetime - built-in module
+
+# Threading support (built-in)
+# threading - built-in module
+
+# Queue management (built-in)
+# queue - built-in module
+
+# Optional: Enhanced data visualization
+matplotlib==3.7.2
+seaborn==0.12.2
+
+# Optional: Additional MQTT tools
+mqtt-client==0.1.0
+
+# Development and debugging tools (optional)
+jupyter==1.0.0
+ipython==8.14.0
+
+# Note: If you encounter installation issues, try:
+# pip install --upgrade pip
+# pip install -r requirements.txt --user
